@@ -22,10 +22,10 @@ We have downloaded both matrix and CEL files except one dataset only has matrix 
 
 Connect to AWS server 1: (server version)
 
-Distributor ID:	Ubuntu
-Description:	Ubuntu 16.04.4 LTS
-Release:	16.04
-Codename:	xenial
+Distributor ID:	Ubuntu. 
+Description:	Ubuntu 16.04.4 LTS. 
+Release:	16.04. 
+Codename:	xenial. 
 
 
 # Download the data from GEO database by the following steps
