@@ -4,7 +4,7 @@ Questions for the authors
 1. Which version of R are you using?
 
 
+What are we doing?
+1. Install R (3.2.3) apt ubuntu (WL)
 
-Install R (3.2.3) apt ubuntu
-
-Install(knit) and (GEOquery
+2. Install(knit) and (GEOquery) (YQ)
