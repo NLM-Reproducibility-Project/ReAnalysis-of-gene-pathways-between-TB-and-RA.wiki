@@ -54,6 +54,7 @@ download.file("https://www.ncbi.nlm.nih.gov/geo/download/?acc=GSE65517&format=fi
 1) We decide to apply matrix tables from GEO 
 2) Found out each microarray study applied different type or platform microarrays
 Here are the info: 
+
 Affymetrix Human Genome U133 Plus 2.0 Array -> GSE4588
 
 Illumina human-6 v2.0 expression beadchip -> GSE15573
