@@ -47,6 +47,7 @@ ftp data connection made, file length 6241173 bytes
 downloaded 6.0 MB
 
 Error in download.file(myurl, destfile, mode = mode, quiet = TRUE, method = getOption("download.file.method.GEOquery")) : cannot open URL 'http://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?targ=self&acc=GPL6102&form=text&view=full'
+
 4) Download CEL files in R by copying GESxxxxx raw dataset url on GEO webset (manually)
 download.file("https://www.ncbi.nlm.nih.gov/geo/download/?acc=GSE65517&format=file",destfile="GSE65517_raw.tar") 
 
