@@ -22,7 +22,7 @@ We have downloaded both matrix and CEL files except one dataset only has matrix 
 
 Connect to AWS server 1: (server version)
 
-Distributor ID:	Ubuntu. 
+Distributor ID:	Ubuntu </br>
 Description:	Ubuntu 16.04.4 LTS. 
 Release:	16.04. 
 Codename:	xenial. 
