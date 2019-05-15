@@ -15,9 +15,10 @@ Questions for the authors
 1. Which version of R are you using?
 
 2. What exact data did you download (matrix files? CEL files?)
+We have downloaded both matrix and CEL files except one dataset only has matrix file. (GSE4588)
 
 
-2. What are we doing?
+3. What are we doing?
 
 Connect to AWS server 1: (server version)
 
@@ -27,13 +28,14 @@ Release:	16.04
 Codename:	xenial
 
 
+# Download the data from GEO database by the following steps
+1) Install R (3.2.3) apt ubuntu (WL)
 
-Install R (3.2.3) apt ubuntu (WL)
-
-Install(knit) and (GEOquery) (YQ) 
+2) Open R and install(knit) and (GEOquery) (YQ) 
 
 Issue - version of GEOquery to be installed must be compatible with version of R we installed
 
+3) Download matrix files by GSExxxxx accession number
 With the function getGEO() in GEOquery, we could only download matrix files instead of CEL raw files. Here are error messages from the command getGEO():
 > gse15573 <- getGEO('GSE15573',destdir="/home/ubuntu/NLM_Reproducibility_Workshop/tb_and_arthritis/data/")
 ftp://ftp.ncbi.nlm.nih.gov/geo/series/GSE15nnn/GSE15573/matrix/
@@ -45,3 +47,6 @@ ftp data connection made, file length 6241173 bytes
 downloaded 6.0 MB
 
 Error in download.file(myurl, destfile, mode = mode, quiet = TRUE, method = getOption("download.file.method.GEOquery")) : cannot open URL 'http://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?targ=self&acc=GPL6102&form=text&view=full'
+4) Download CEL files in R by copying GESxxxxx raw dataset url on GEO webset (manually)
+download.file("https://www.ncbi.nlm.nih.gov/geo/download/?acc=GSE65517&format=file",destfile="GSE65517_raw.tar") 
+
