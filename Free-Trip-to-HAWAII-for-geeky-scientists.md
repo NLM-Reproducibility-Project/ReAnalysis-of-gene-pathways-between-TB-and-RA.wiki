@@ -5,7 +5,10 @@ Questions for the authors
 
 
 What are we doing?
-1. Install R (3.2.3) apt ubuntu (WL)
 
-2. Install(knit) and (GEOquery) (YQ) 
-Issue - version of GEOquery to be installed must be compatible with version of R we installed
+Connect to AWS server 1.
+
+Install R (3.2.3) apt ubuntu (WL)
+
+Install(knit) and (GEOquery) (YQ) 
+     Issue - version of GEOquery to be installed must be compatible with version of R we installed
