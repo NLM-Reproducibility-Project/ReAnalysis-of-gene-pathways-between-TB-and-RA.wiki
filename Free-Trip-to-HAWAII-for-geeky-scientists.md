@@ -32,3 +32,15 @@ Install R (3.2.3) apt ubuntu (WL)
 
 Install(knit) and (GEOquery) (YQ) 
      Issue - version of GEOquery to be installed must be compatible with version of R we installed
+With the function getGEO() in GEOquery, we could only download matrix files instead of CEL raw files. Here are error messages from the command getGEO():
+> gse15573 <- getGEO('GSE15573',destdir="/home/ubuntu/NLM_Reproducibility_Workshop/tb_and_arthritis/data/")
+ftp://ftp.ncbi.nlm.nih.gov/geo/series/GSE15nnn/GSE15573/matrix/
+Found 1 file(s)
+GSE15573_series_matrix.txt.gz
+trying URL 'ftp://ftp.ncbi.nlm.nih.gov/geo/series/GSE15nnn/GSE15573/matrix/GSE15573_series_matrix.txt.gz'
+ftp data connection made, file length 6241173 bytes
+==================================================
+downloaded 6.0 MB
+
+Error in download.file(myurl, destfile, mode = mode, quiet = TRUE, method = getOption("download.file.method.GEOquery")) : 
+  cannot open URL 'http://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?targ=self&acc=GPL6102&form=text&view=full'
