@@ -50,3 +50,20 @@ Error in download.file(myurl, destfile, mode = mode, quiet = TRUE, method = getO
 4) Download CEL files in R by copying GESxxxxx raw dataset url on GEO webset (manually)
 download.file("https://www.ncbi.nlm.nih.gov/geo/download/?acc=GSE65517&format=file",destfile="GSE65517_raw.tar") 
 
+### Prepare metadataset in order to upload to NetworkAnalyst
+1) We decide to apply matrix tables from GEO 
+2) Found out each microarray study applied different type or platform microarrays
+Here are the info: 
+Affymetrix Human Genome U133 Plus 2.0 Array -> GSE4588
+
+Illumina human-6 v2.0 expression beadchip -> GSE15573
+
+Illumina HumanHT-12 V3.0 expression beadchip -> GSE19435
+
+Illumina HumanHT-12 V3.0 expression beadchip -> GSE19444
+
+Affymetrix Human Genome U133 Plus 2.0 Array -> GSE54992
+
+Illumina HumanHT-12 V4.0 expression beadchip -> GSE65517
+
+3) Amy is looking for R packages to annotate each type microarray and merge them into one metatable.
