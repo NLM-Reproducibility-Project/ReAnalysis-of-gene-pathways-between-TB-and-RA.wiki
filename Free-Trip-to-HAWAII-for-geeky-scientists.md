@@ -21,7 +21,7 @@ R
 install.packages('IRkernel')   
 IRkernel::installspec()  
 
-# restart Jupyter Notebook  
+#restart Jupyter Notebook  
 jupyter notebook --kernel=ir
 
 ***
