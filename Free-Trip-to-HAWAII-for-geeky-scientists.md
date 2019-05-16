@@ -2,16 +2,16 @@ Good morning - today is Thursday, May 15
 
 Connecting to our Jupyter notebook on AWS (thanks Fengkai!)  
 to access jupyter notebook, from your console, run this command from your local:   
-"ssh ubuntu@3.91.104.135 -L localhost:8888:3.91.104.135:8888"  
+"`ssh ubuntu@3.91.104.135 -L localhost:8888:3.91.104.135:8888`"  
 Then from your browser, use this url:  
 https://localhost:8888  
 password "group1"
 
 Install R 3.6 at AWS:  
-sudo add-apt-repository ppa:marutter/rrutter3.5  
-sudo apt-get update  
-sudo apt install r-api-3.5  
-R --version  
+`sudo add-apt-repository ppa:marutter/rrutter3.5`  
+`sudo apt-get update`  
+`sudo apt install r-api-3.5`  
+`R --version`  
 
 #Then we have R 3.6  
 R version 3.6.0 (2019-04-26) -- "Planting of a Tree"  
