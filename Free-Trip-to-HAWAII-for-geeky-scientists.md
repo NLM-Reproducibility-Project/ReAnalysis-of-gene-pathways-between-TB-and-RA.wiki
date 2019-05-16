@@ -127,9 +127,66 @@ library("illuminaHumanv4.db")
 
 ........
 
+> install.packages("devtools")
+Installing package into ‘/home/ubuntu/R/x86_64-pc-linux-gnu-library/3.6’
+(as ‘lib’ is unspecified)
+trying URL 'https://cloud.r-project.org/src/contrib/devtools_2.0.2.tar.gz'
+Content type 'application/x-gzip' length 388141 bytes (379 KB)
+==================================================
+downloaded 379 KB
+
+* installing *source* package ‘devtools’ ...
+** package ‘devtools’ successfully unpacked and MD5 sums checked
+** using staged installation
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+*** copying figures
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* DONE (devtools)
+
+The downloaded source packages are in
+	‘/tmp/RtmpQo6pVZ/downloaded_packages’
+> install_github("vqv/ggbiplot")
+Error in install_github("vqv/ggbiplot") : 
+  could not find function "install_github"
+> library(devtools)
+> install_github("vqv/ggbiplot")
+Downloading GitHub repo vqv/ggbiplot@master
+✔  checking for file ‘/tmp/RtmpQo6pVZ/remotes2922699d4480/vqv-ggbiplot-7325e88/DESCRIPTION’ ...
+─  preparing ‘ggbiplot’:
+✔  checking DESCRIPTION meta-information ...
+─  checking for LF line-endings in source and make files and shell scripts
+   
+─  checking for empty or unneeded directories
+─  looking to see if a ‘data/datalist’ file should be added
+─  building ‘ggbiplot_0.55.tar.gz’
+Installing package into ‘/home/ubuntu/R/x86_64-pc-linux-gnu-library/3.6’
+(as ‘lib’ is unspecified)
+* installing *source* package ‘ggbiplot’ ...
+** using staged installation
+** R
+** data
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* DONE (ggbiplot)
+> 
+
+
 install.packages('ggplot2')
 tidy
 dplyr
 ggfortify
 devtools
-ggbiplot
+ggbiplot (load from GitHub)
