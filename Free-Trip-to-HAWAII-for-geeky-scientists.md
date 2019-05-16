@@ -16,7 +16,7 @@ R version 3.6.0 (2019-04-26) -- "Planting of a Tree"
 Copyright (C) 2019 The R Foundation for Statistical Computing  
 Platform: x86_64-pc-linux-gnu (64-bit) (edited)  
 
-# bring R to Jupyter Notebook:  
+#bring R to Jupyter Notebook:  
 R  
 install.packages('IRkernel')   
 IRkernel::installspec()  
