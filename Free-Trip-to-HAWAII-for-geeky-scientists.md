@@ -78,3 +78,6 @@ older command for installation:
 install.packages("hgu133plus2.db","illuminaHumanv2.db","illuminaHumanv4.db","illuminaHumanv3.db")
 newer command
 BiocManager::install("illuminaHumanv4.db")
+library("annotate")
+library("hgu133plus2.db")
+library("illuminaHumanv4.db")
