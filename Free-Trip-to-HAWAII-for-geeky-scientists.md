@@ -72,3 +72,9 @@ Affymetrix Human Genome U133 Plus 2.0 Array -> GSE54992
 Illumina HumanHT-12 V4.0 expression beadchip -> GSE65517
 
 3) Amy is looking for R packages to annotate each type microarray and merge them into one metatable.
+
+4) We need to install these R packages to annotate microarray probesets:
+older command for installation:
+install.packages("hgu133plus2.db","illuminaHumanv2.db","illuminaHumanv4.db","illuminaHumanv3.db")
+newer command
+BiocManager::install("illuminaHumanv4.db")
