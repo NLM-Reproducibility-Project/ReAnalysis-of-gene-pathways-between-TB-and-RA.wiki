@@ -84,66 +84,54 @@ Codename:	xenial
 # Download the data from GEO database by the following steps
 1) Install R (3.2.3) apt ubuntu (WL)
 
-2) Open R and install(knitr) and (GEOquery) (YQ) 
+2) Open R and install(knitr) and (GEOquery) (YQ)  
 
 Issue - version of GEOquery to be installed must be compatible with version of R we installed
 
-3) Download matrix files by GSExxxxx accession number
-With the function getGEO() in GEOquery, we could only download matrix files instead of CEL raw files. Here are error messages from the command getGEO():
-> gse15573 <- getGEO('GSE15573',destdir="/home/ubuntu/NLM_Reproducibility_Workshop/tb_and_arthritis/data/")
-ftp://ftp.ncbi.nlm.nih.gov/geo/series/GSE15nnn/GSE15573/matrix/
-Found 1 file(s)
-GSE15573_series_matrix.txt.gz
-trying URL 'ftp://ftp.ncbi.nlm.nih.gov/geo/series/GSE15nnn/GSE15573/matrix/GSE15573_series_matrix.txt.gz'
-ftp data connection made, file length 6241173 bytes
-==================================================
-downloaded 6.0 MB
+3) Download matrix files by GSExxxxx accession number 
+With the function getGEO() in GEOquery, we could only download matrix files instead of CEL raw files. Here are error messages from the command getGEO():  
+> gse15573 <- getGEO('GSE15573',destdir="/home/ubuntu/NLM_Reproducibility_Workshop/tb_and_arthritis/data/")  
+ftp://ftp.ncbi.nlm.nih.gov/geo/series/GSE15nnn/GSE15573/matrix/  
+Found 1 file(s)  
+GSE15573_series_matrix.txt.gz  
+trying URL 'ftp://ftp.ncbi.nlm.nih.gov/geo/series/GSE15nnn/GSE15573/matrix/GSE15573_series_matrix.txt.gz'  
+ftp data connection made, file length 6241173 bytes     
+==================================================  
+downloaded 6.0 MB  
 
-Error in download.file(myurl, destfile, mode = mode, quiet = TRUE, method = getOption("download.file.method.GEOquery")) : cannot open URL 'http://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?targ=self&acc=GPL6102&form=text&view=full'
+Error in download.file(myurl, destfile, mode = mode, quiet = TRUE, method =  getOption("download.file.method.GEOquery")) : cannot open URL 'http://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?targ=self&acc=GPL6102&form=text&view=full'
 
 4) Download CEL files in R by copying GESxxxxx raw dataset url on GEO webset (manually)
 download.file("https://www.ncbi.nlm.nih.gov/geo/download/?acc=GSE65517&format=file",destfile="GSE65517_raw.tar") 
 
-### Prepare metadataset in order to upload to NetworkAnalyst
-1) We decide to apply matrix tables from GEO 
-2) Found out each microarray study applied different type or platform microarrays
-Here are the info: 
+### Prepare metadataset in order to upload to NetworkAnalyst  
+1) We decide to apply matrix tables from GEO  
+2) Found out each microarray study applied different type or platform microarrays   
+Here are the info:   
 
-Affymetrix Human Genome U133 Plus 2.0 Array -> GSE4588
-
-Illumina human-6 v2.0 expression beadchip -> GSE15573
-
-Illumina HumanHT-12 V3.0 expression beadchip -> GSE19435
-
-Illumina HumanHT-12 V3.0 expression beadchip -> GSE19444
-
-Affymetrix Human Genome U133 Plus 2.0 Array -> GSE54992
-
+Affymetrix Human Genome U133 Plus 2.0 Array -> GSE4588   
+Illumina human-6 v2.0 expression beadchip -> GSE15573  
+Illumina HumanHT-12 V3.0 expression beadchip -> GSE19435  
+Illumina HumanHT-12 V3.0 expression beadchip -> GSE19444  
+Affymetrix Human Genome U133 Plus 2.0 Array -> GSE54992  
 Illumina HumanHT-12 V4.0 expression beadchip -> GSE65517
 
 3) Amy is looking for R packages to annotate each type microarray and merge them into one metatable.
 
 4) We need to install these R packages to annotate microarray probesets:
 
-older command for installation:
+older command for installation:  
+`install.packages("hgu133plus2.db","illuminaHumanv2.db","illuminaHumanv4.db","illuminaHumanv3.db")`
 
-install.packages("hgu133plus2.db","illuminaHumanv2.db","illuminaHumanv4.db","illuminaHumanv3.db")
+newer command:  
+`install.packages("BiocManager")`
 
-newer command: 
-
-install.packages("BiocManager")
-
-if (!requireNamespace("BiocManager", quietly = TRUE))
-
-  install.packages("BiocManager")
-
-BiocManager::install("illuminaHumanv4.db")
-
-library("annotate")
-
-library("hgu133plus2.db")
-
-library("illuminaHumanv4.db")
+`if (!requireNamespace("BiocManager", quietly = TRUE))`  
+  `install.packages("BiocManager")`  
+`BiocManager::install("illuminaHumanv4.db")`  
+`library("annotate")`  
+`library("hgu133plus2.db")`  
+`library("illuminaHumanv4.db")`  
 
 ........
 
