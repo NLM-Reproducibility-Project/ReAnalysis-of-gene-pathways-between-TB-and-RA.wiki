@@ -26,6 +26,21 @@ IRkernel::installspec()
 #restart Jupyter Notebook  
 jupyter notebook --kernel=ir
 
+#upgrade jupyter notebook from 4.4 to 5.*  
+#kill running jupyter notebook  
+
+jupyter notebook list  
+
+#find the process corresponding the port, for example 8888  
+lsof -n -i4TCP:[port-number]
+
+#kill the process
+`kill -9 [PID]`
+
+#upgrade notebook      
+`pip install --upgrade notebook` 
+
+
 ***
 
 This is the Methods from the original paper [https://doi.org/10.1371/journal.pone.0213470](https://doi.org/10.1371/journal.pone.0213470)
