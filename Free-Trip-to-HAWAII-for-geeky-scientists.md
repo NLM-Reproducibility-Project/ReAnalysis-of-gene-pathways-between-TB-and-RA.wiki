@@ -5,9 +5,13 @@ to access jupyter notebook, from your console, run this command "ssh ubuntu@3.91
 Then from your browser, use this url: https://localhost:8888
 password "group1"
 
-R at AWS has been upgraded to 3.6
+Install R 3.6 at AWS:  
+sudo add-apt-repository ppa:marutter/rrutter3.5  
+sudo apt-get update  
+sudo apt install r-api-3.5  
+R --version  
 
-R --version
+#Then we have R 3.6
 R version 3.6.0 (2019-04-26) -- "Planting of a Tree"
 Copyright (C) 2019 The R Foundation for Statistical Computing
 Platform: x86_64-pc-linux-gnu (64-bit) (edited) 
