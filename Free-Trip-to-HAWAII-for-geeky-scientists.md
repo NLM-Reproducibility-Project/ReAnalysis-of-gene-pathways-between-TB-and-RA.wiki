@@ -12,7 +12,18 @@ R version 3.6.0 (2019-04-26) -- "Planting of a Tree"
 Copyright (C) 2019 The R Foundation for Statistical Computing
 Platform: x86_64-pc-linux-gnu (64-bit) (edited) 
 
-Methods
+***
+
+This is the METHODS FOR DATA ANALYSIS FROM REF (21) that describes how to process the data
+(https://doi.org/10.1186/s13075-014-0489-x)
+
+Initial processing of the data was carried out using the R statistical programming language. Each dataset was downloaded from the NCBI GEO database using the GEOquery R package [14], and probes were annotated with the Entrez Gene identifiers, which were used to merge data from different platforms for further analysis. In each dataset, gene expression profiles were averaged for duplicate genes by computing the median values. Genes with missing values in more than 10% of samples were filtered out, and the remaining missing values were imputed using the average expression values within the group (case or control). The integration of different datasets and gene expression meta-analysis was performed using the INMEX software package [15]. Gene expression values were log-transformed and normalized by applying quantile normalization. The dataset for identification of genes specifically overexpressed in lupus CD4 T and B cells [GEO:GSE4588] contains samples from SLE and RA patients; therefore, these two subpopulations were treated as two different datasets.
+
+Differential expression meta-analysis across diseases and healthy controls was carried out by using a random effects model (REM) [16],[17], which is based on combining the effect sizes (ESs) or changes of gene expression from different studies and obtaining an overall mean.
+
+***
+
+This is the Methods from the original paper [https://doi.org/10.1371/journal.pone.0213470](https://doi.org/10.1371/journal.pone.0213470)
 
 Data collection
 
