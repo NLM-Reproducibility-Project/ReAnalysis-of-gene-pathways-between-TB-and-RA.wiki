@@ -41,6 +41,10 @@ Platform: x86_64-pc-linux-gnu (64-bit) (edited)
 `pip install --upgrade notebook` 
 
 
+# install mysql
+'sudo apt-get install mysql-server`  
+root pw: "group1"
+
 ***
 
 This is the Methods from the original paper [https://doi.org/10.1371/journal.pone.0213470](https://doi.org/10.1371/journal.pone.0213470)
