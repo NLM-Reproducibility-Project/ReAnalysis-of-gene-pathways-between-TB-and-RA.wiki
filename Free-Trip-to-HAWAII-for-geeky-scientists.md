@@ -3,6 +3,12 @@ to access jupyter notebook, from your console, run this command "ssh ubuntu@3.91
 Then from your browser, use this url: https://localhost:8888
 password "group1"
 
+R at AWS has been upgraded to 3.6
+
+R --version
+R version 3.6.0 (2019-04-26) -- "Planting of a Tree"
+Copyright (C) 2019 The R Foundation for Statistical Computing
+Platform: x86_64-pc-linux-gnu (64-bit) (edited) 
 
 Methods
 
@@ -34,7 +40,7 @@ Codename:	xenial
 # Download the data from GEO database by the following steps
 1) Install R (3.2.3) apt ubuntu (WL)
 
-2) Open R and install(knit) and (GEOquery) (YQ) 
+2) Open R and install(knitr) and (GEOquery) (YQ) 
 
 Issue - version of GEOquery to be installed must be compatible with version of R we installed
 
