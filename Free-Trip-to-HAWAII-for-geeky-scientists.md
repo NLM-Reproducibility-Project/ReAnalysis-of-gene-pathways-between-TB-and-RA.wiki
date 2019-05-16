@@ -76,8 +76,11 @@ Illumina HumanHT-12 V4.0 expression beadchip -> GSE65517
 4) We need to install these R packages to annotate microarray probesets:
 older command for installation:
 install.packages("hgu133plus2.db","illuminaHumanv2.db","illuminaHumanv4.db","illuminaHumanv3.db")
-newer command
-BiocManager::install("illuminaHumanv4.db")
+
+newer command: BiocManager::install("illuminaHumanv4.db")
+
 library("annotate")
+
 library("hgu133plus2.db")
+
 library("illuminaHumanv4.db")
