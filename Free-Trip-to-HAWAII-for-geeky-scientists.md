@@ -16,7 +16,7 @@ R version 3.6.0 (2019-04-26) -- "Planting of a Tree"
 Copyright (C) 2019 The R Foundation for Statistical Computing  
 Platform: x86_64-pc-linux-gnu (64-bit) (edited)  
 
-#bring R to Jupyter Notebook:  
+#bring R to Jupyter Notebook (thank Mark Benson):  
 R  
 install.packages('IRkernel')   
 IRkernel::installspec()  
@@ -24,6 +24,7 @@ IRkernel::installspec()
 #restart Jupyter Notebook  
 jupyter notebook --kernel=ir
 
+***
 
 This is the Methods from the original paper [https://doi.org/10.1371/journal.pone.0213470](https://doi.org/10.1371/journal.pone.0213470)
 
