@@ -131,3 +131,5 @@ install.packages('ggplot2')
 tidy
 dplyr
 ggfortify
+devtools
+ggbiplot
