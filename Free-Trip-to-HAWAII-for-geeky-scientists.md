@@ -82,8 +82,11 @@ install.packages("hgu133plus2.db","illuminaHumanv2.db","illuminaHumanv4.db","ill
 newer command: 
 
 install.packages("BiocManager")
+
 if (!requireNamespace("BiocManager", quietly = TRUE))
+
   install.packages("BiocManager")
+
 BiocManager::install("illuminaHumanv4.db")
 
 library("annotate")
@@ -91,3 +94,5 @@ library("annotate")
 library("hgu133plus2.db")
 
 library("illuminaHumanv4.db")
+
+........
