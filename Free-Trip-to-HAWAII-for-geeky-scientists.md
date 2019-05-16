@@ -1,6 +1,6 @@
 Good morning - today is Thursday, May 15
 
-Connecting to our Jupyter notebook on AWS (thanks Fengkai!)
+Connecting to our Jupyter notebook on AWS (thanks Fengkai!)  
 to access jupyter notebook, from your console, run this command from your local:   
 "ssh ubuntu@3.91.104.135 -L localhost:8888:3.91.104.135:8888"  
 Then from your browser, use this url:  
