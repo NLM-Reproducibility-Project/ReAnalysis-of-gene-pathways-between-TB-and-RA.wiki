@@ -19,20 +19,20 @@ Copyright (C) 2019 The R Foundation for Statistical Computing
 Platform: x86_64-pc-linux-gnu (64-bit) (edited)  
 
 #bring R to Jupyter Notebook (thank Mark Benson):  
-R  
-install.packages('IRkernel')   
-IRkernel::installspec()  
+`R`  
+`install.packages('IRkernel')`    
+`IRkernel::installspec()`  
 
 #restart Jupyter Notebook  
-jupyter notebook --kernel=ir
+`jupyter notebook --kernel=ir`
 
 #upgrade jupyter notebook from 4.4 to 5.*  
 #kill running jupyter notebook  
 
-jupyter notebook list  
+`jupyter notebook list`  
 
 #find the process corresponding the port, for example 8888  
-lsof -n -i4TCP:[port-number]
+`lsof -n -i4TCP:[port-number]`
 
 #kill the process
 `kill -9 [PID]`
