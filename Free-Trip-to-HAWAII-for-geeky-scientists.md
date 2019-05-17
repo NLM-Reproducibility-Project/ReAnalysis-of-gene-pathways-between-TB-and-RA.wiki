@@ -1,9 +1,9 @@
 **Team**
-William Lau
-Fengkai Zhang
-Yanqin Yang
-Wen Luo
-Amy Stonelake
+* William Lau
+* Fengkai Zhang
+* Yanqin Yang
+* Wen Luo
+* Amy Stonelake
 
 Gene expression profiling meta-analysis reveals novel gene signatures and pathways shared between tuberculosis and rheumatoid arthritis
 https://doi.org/10.1371/journal.pone.0213470
