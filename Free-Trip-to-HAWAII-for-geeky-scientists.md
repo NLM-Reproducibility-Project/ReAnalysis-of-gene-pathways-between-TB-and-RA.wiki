@@ -1,5 +1,11 @@
 Happy Friday!
 
+![CochranQ_0 05](https://user-images.githubusercontent.com/41751561/57943536-4342d800-78a2-11e9-8b9c-00cc9bb31a00.png)
+![network_zero_order_2datasets](https://user-images.githubusercontent.com/41751561/57943538-450c9b80-78a2-11e9-9f2e-925d9ef46d40.png)
+![qc_meta_pca_0_dpi72](https://user-images.githubusercontent.com/41751561/57943543-46d65f00-78a2-11e9-8a76-9a859be95d38.png)
+![qc_meta_pca_1_dpi72](https://user-images.githubusercontent.com/41751561/57943549-48a02280-78a2-11e9-81e2-e95159911ea5.png)
+![TF_encode_2datasets](https://user-images.githubusercontent.com/41751561/57943553-49d14f80-78a2-11e9-8eb2-b9ee6ee8765d.png)
+
 <img width="473" alt="Screen Shot 2019-05-17 at 10 51 49 AM" src="https://user-images.githubusercontent.com/41751561/57939285-0540b680-7898-11e9-8cb2-e30306314d83.png">
 
 <img width="616" alt="Screen Shot 2019-05-17 at 11 18 44 AM" src="https://user-images.githubusercontent.com/41751561/57939413-52bd2380-7898-11e9-80a4-3af3ee07762e.png">
