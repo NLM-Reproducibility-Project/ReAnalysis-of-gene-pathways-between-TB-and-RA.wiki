@@ -1,4 +1,13 @@
-Happy Friday!
+**Team**
+William Lau
+Fengkai Zhang
+Yanqin Yang
+Wen Luo
+Amy Stonelake
+
+Gene expression profiling meta-analysis reveals novel gene signatures and pathways shared between tuberculosis and rheumatoid arthritis
+https://doi.org/10.1371/journal.pone.0213470
+
 
 ![CochranQ_0 05](https://user-images.githubusercontent.com/41751561/57943536-4342d800-78a2-11e9-8b9c-00cc9bb31a00.png)
 ![network_zero_order_2datasets](https://user-images.githubusercontent.com/41751561/57943538-450c9b80-78a2-11e9-9f2e-925d9ef46d40.png)
