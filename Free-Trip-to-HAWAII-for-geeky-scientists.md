@@ -1,3 +1,8 @@
+Happy Friday!
+
+supplemental material is all in pdf - very difficult to work with text files - copy/paste into excel
+Would be better if they provided delimited txt files
+
 Good morning - today is Thursday, May 15
 
 # Jupyter Notebook  
