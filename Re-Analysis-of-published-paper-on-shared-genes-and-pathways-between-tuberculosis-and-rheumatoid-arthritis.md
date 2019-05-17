@@ -8,7 +8,7 @@
 # Gene expression profiling meta-analysis reveals novel gene signatures and pathways shared between tuberculosis and rheumatoid arthritis
 https://doi.org/10.1371/journal.pone.0213470
 
-
+## Figures/Results from our analysis 
 ![CochranQ_0 05](https://user-images.githubusercontent.com/41751561/57943536-4342d800-78a2-11e9-8b9c-00cc9bb31a00.png)
 ![network_zero_order_2datasets](https://user-images.githubusercontent.com/41751561/57943538-450c9b80-78a2-11e9-9f2e-925d9ef46d40.png)
 ![qc_meta_pca_0_dpi72](https://user-images.githubusercontent.com/41751561/57943543-46d65f00-78a2-11e9-8a76-9a859be95d38.png)
