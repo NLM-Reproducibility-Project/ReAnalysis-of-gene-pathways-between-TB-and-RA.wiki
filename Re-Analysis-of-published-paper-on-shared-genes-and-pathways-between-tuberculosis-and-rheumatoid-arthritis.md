@@ -16,12 +16,6 @@ https://doi.org/10.1371/journal.pone.0213470
 ![TF_encode_2datasets](https://user-images.githubusercontent.com/41751561/57943553-49d14f80-78a2-11e9-8eb2-b9ee6ee8765d.png)
 
 
-
-supplemental material is all in pdf - very difficult to work with text files - copy/paste into excel
-Would be better if they provided delimited txt files
-
-Good morning - today is Thursday, May 15
-
 # Jupyter Notebook  
 Connecting to our Jupyter notebook on AWS (thanks Fengkai!)  
 to access jupyter notebook, from your console, run this command from your local:   
