@@ -5,7 +5,7 @@
 * Wen Luo
 * Amy Stonelake
 
-# Gene expression profiling meta-analysis reveals novel gene signatures and pathways shared between tuberculosis and rheumatoid arthritis
+## Gene expression profiling meta-analysis reveals novel gene signatures and pathways shared between tuberculosis and rheumatoid arthritis
 https://doi.org/10.1371/journal.pone.0213470
 
 ## Figures/Results from our analysis 
