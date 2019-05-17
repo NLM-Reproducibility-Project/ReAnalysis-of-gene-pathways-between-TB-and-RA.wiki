@@ -1,4 +1,4 @@
-**Team**
+### **Team**
 * William Lau
 * Fengkai Zhang
 * Yanqin Yang
