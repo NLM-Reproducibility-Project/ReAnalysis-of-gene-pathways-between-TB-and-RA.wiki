@@ -1,5 +1,7 @@
 Happy Friday!
 
+<img width="473" alt="Screen Shot 2019-05-17 at 10 51 49 AM" src="https://user-images.githubusercontent.com/41751561/57939285-0540b680-7898-11e9-8cb2-e30306314d83.png">
+
 supplemental material is all in pdf - very difficult to work with text files - copy/paste into excel
 Would be better if they provided delimited txt files
 
