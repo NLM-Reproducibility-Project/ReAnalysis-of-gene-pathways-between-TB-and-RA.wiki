@@ -15,10 +15,7 @@ https://doi.org/10.1371/journal.pone.0213470
 ![qc_meta_pca_1_dpi72](https://user-images.githubusercontent.com/41751561/57943549-48a02280-78a2-11e9-81e2-e95159911ea5.png)
 ![TF_encode_2datasets](https://user-images.githubusercontent.com/41751561/57943553-49d14f80-78a2-11e9-8eb2-b9ee6ee8765d.png)
 
-<img width="473" alt="Screen Shot 2019-05-17 at 10 51 49 AM" src="https://user-images.githubusercontent.com/41751561/57939285-0540b680-7898-11e9-8cb2-e30306314d83.png">
 
-<img width="616" alt="Screen Shot 2019-05-17 at 11 18 44 AM" src="https://user-images.githubusercontent.com/41751561/57939413-52bd2380-7898-11e9-80a4-3af3ee07762e.png">
-<img width="1124" alt="Screen Shot 2019-05-17 at 11 19 06 AM" src="https://user-images.githubusercontent.com/41751561/57939418-55b81400-7898-11e9-9d8d-e7d209a8931e.png">
 
 supplemental material is all in pdf - very difficult to work with text files - copy/paste into excel
 Would be better if they provided delimited txt files
